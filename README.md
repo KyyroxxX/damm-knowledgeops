@@ -26,6 +26,19 @@
 
 ---
 
+## 0. Enfoque actual (diciembre 2026)
+
+> **Damm Academy forma. Copilot ayuda en la oficina. KnowledgeOps lleva el saber de los veteranos a la línea.**
+
+El proyecto se ha reenfocado para complementar lo que Damm ya tiene. El centro son ahora las **guías de línea firmadas por veteranos**:
+- cambios de formato guiados;
+- diagnóstico guiado de llenadoras;
+- control de calidad visual con foto patrón.
+
+Se exportan como microformación **SCORM 1.2** a Damm Academy y Malti las ofrece cuando se pregunta por una avería. Detalle en [docs/POSICIONAMIENTO_Y_PRODUCTO.md](docs/POSICIONAMIENTO_Y_PRODUCTO.md). Las secciones siguientes describen la propuesta original y se mantienen como referencia.
+
+---
+
 ## 1. Project Overview
 
 **Damm KnowledgeOps** is an enterprise-grade cloud-native platform designed as a proposed solution for the **MetròpolisFPLab** innovation challenge presented by **Damm**.
